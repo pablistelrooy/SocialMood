@@ -1,0 +1,6 @@
+{
+  "name": "ViñaSocial - Amigos & Eventos en Bares",
+  "description": "Plataforma social y red de amigos en Viña del Mar con eventos exclusivos en bares, matches por aficiones y membresías para salidas y fiestas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
